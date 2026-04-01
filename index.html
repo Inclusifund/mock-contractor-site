@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Summit Ceilings & Partitions | Expert Contractor London & South East</title>
+<meta name="description" content="Specialist ceilings and partitions contractor. Suspended ceilings, drylining, MF ceilings, fire-rated systems and heritage restoration across London and South East England.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #1a2332;
+    --navy-light: #243447;
+    --gold: #c8973e;
+    --gold-light: #daa84e;
+    --cream: #f8f5f0;
+    --white: #ffffff;
+    --slate: #475569;
+    --slate-light: #64748b;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Inter', system-ui, sans-serif; background: #fff; color: #1a1a1a; overflow-x: hidden; }
+  .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+
+  /* HEADER */
+  header {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 50;
+    background: rgba(26,35,50,0.95); backdrop-filter: blur(8px);
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+  }
+  .header-inner {
+    display: flex; align-items: center; justify-content: space-between;
+    height: 80px;
+  }
+  .logo-name { font-size: 20px; font-weight: 700; color: #fff; letter-spacing: 0.05em; }
+  .logo-sub { font-size: 10px; color: var(--gold); letter-spacing: 0.2em; text-transform: uppercase; }
+  nav a {
+    color: rgba(255,255,255,0.8); text-decoration: none; font-size: 14px;
+    margin-left: 32px; transition: color 0.2s;
+  }
+  nav a:hover { color: var(--gold); }
+  .nav-cta {
+    background: var(--gold); color: var(--navy) !important; font-weight: 600;
+    padding: 10px 20px; border-radius: 6px;
+  }
+  .nav-cta:hover { background: var(--gold-light) !important; }
+
+  /* HERO */
+  .hero {
+    background: var(--navy); padding: 160px 24px 100px;
+    position: relative; overflow: hidden;
+  }
+  .hero-bg {
+    position: absolute; inset: 0;
+    background: linear-gradient(135deg, var(--navy) 0%, #243447 50%, #1a3050 100%);
+    opacity: 0.9;
+  }
+  .hero-content { position: relative; z-index: 1; max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: rgba(200,151,62,0.1); border: 1px solid rgba(200,151,62,0.3);
+    border-radius: 100px; padding: 6px 16px; margin-bottom: 32px;
+  }
+  .hero-badge-dot { width: 8px; height: 8px; background: var(--gold); border-radius: 50%; }
+  .hero-badge span { color: var(--gold); font-size: 13px; font-weight: 500; }
+  .hero h1 { font-size: clamp(36px, 4vw, 56px); font-weight: 700; color: #fff; line-height: 1.15; margin-bottom: 24px; }
+  .hero h1 span { color: var(--gold); }
+  .hero p { font-size: 18px; color: rgba(255,255,255,0.7); line-height: 1.7; margin-bottom: 40px; max-width: 560px; }
+  .hero-btns { display: flex; gap: 16px; flex-wrap: wrap; }
+  .btn-gold {
+    display: inline-flex; align-items: center; justify-content: center;
+    background: var(--gold); color: var(--navy); font-weight: 600;
+    padding: 16px 32px; border-radius: 6px; text-decoration: none; font-size: 17px;
+    transition: background 0.2s;
+  }
+  .btn-gold:hover { background: var(--gold-light); }
+  .btn-outline {
+    display: inline-flex; align-items: center; justify-content: center;
+    border: 2px solid rgba(255,255,255,0.2); color: #fff; font-weight: 600;
+    padding: 16px 32px; border-radius: 6px; text-decoration: none; font-size: 17px;
+    transition: all 0.2s;
+  }
+  .btn-outline:hover { border-color: var(--gold); color: var(--gold); }
+  .hero-stats { display: grid; grid-template-columns: repeat(3,1fr); gap: 32px; margin-top: 64px; padding-top: 32px; border-top: 1px solid rgba(255,255,255,0.1); }
+  .stat-num { font-size: 40px; font-weight: 700; color: var(--gold); }
+  .stat-label { font-size: 13px; color: rgba(255,255,255,0.5); margin-top: 4px; }
+  .hero-visual { position: relative; }
+  .hero-visual-main {
+    border-radius: 12px; overflow: hidden; box-shadow: 0 24px 64px rgba(0,0,0,0.4);
+    background: linear-gradient(135deg, #2a3a4a, #3a4a5a); height: 480px;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .hero-visual-main svg { width: 120px; height: 120px; opacity: 0.3; color: var(--gold); }
+  @media (max-width: 900px) {
+    .hero-content { grid-template-columns: 1fr; }
+    .hero-visual { display: none; }
+    .hero { padding: 140px 24px 80px; }
+  }
+
+  /* SECTION COMMON */
+  section { padding: 80px 24px; }
+  .section-label { font-size: 12px; font-weight: 600; color: var(--gold); text-transform: uppercase; letter-spacing: 0.15em; margin-bottom: 12px; }
+  .section-title { font-size: clamp(28px, 3vw, 40px); font-weight: 700; color: var(--navy); margin-bottom: 16px; }
+  .section-sub { font-size: 17px; color: var(--slate-light); line-height: 1.7; max-width: 640px; margin: 0 auto; }
+  .text-center { text-align: center; }
+  .mb-64 { margin-bottom: 64px; }
+
+  /* SERVICES */
+  #services { background: #fff; }
+  .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
+  .service-card {
+    border: 1px solid #f1f1f1; border-radius: 10px; padding: 32px;
+    transition: all 0.3s; cursor: default;
+  }
+  .service-card:hover { border-color: rgba(200,151,62,0.3); box-shadow: 0 8px 32px rgba(0,0,0,0.08); }
+  .service-icon {
+    width: 56px; height: 56px; background: rgba(200,151,62,0.1); border-radius: 10px;
+    display: flex; align-items: center; justify-content: center; margin-bottom: 20px;
+    color: var(--gold); transition: all 0.3s;
+  }
+  .service-card:hover .service-icon { background: var(--gold); color: var(--navy); }
+  .service-card h3 { font-size: 19px; font-weight: 700; color: var(--navy); margin-bottom: 12px; }
+  .service-card p { color: var(--slate-light); line-height: 1.7; font-size: 15px; }
+
+  /* SECTORS */
+  #sectors { background: var(--cream); }
+  .sectors-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
+  .sector-card {
+    background: #fff; border-radius: 10px; overflow: hidden;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06); transition: all 0.3s;
+  }
+  .sector-card:hover { box-shadow: 0 12px 40px rgba(0,0,0,0.12); transform: translateY(-4px); }
+  .sector-img {
+    height: 180px; background: linear-gradient(135deg, var(--navy-light), var(--navy));
+    position: relative; display: flex; align-items: flex-end;
+  }
+  .sector-img-overlay { position: absolute; inset: 0; background: linear-gradient(to top, rgba(26,35,50,0.7), transparent); }
+  .sector-img h3 { position: relative; z-index: 1; color: #fff; font-size: 18px; font-weight: 700; padding: 16px; }
+  .sector-card p { padding: 20px; color: var(--slate-light); font-size: 14px; line-height: 1.7; }
+
+  /* ABOUT */
+  #about { background: #fff; }
+  .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
+  .about-img {
+    border-radius: 12px; background: linear-gradient(135deg, #2a3a4a, #3a5060);
+    height: 420px; position: relative;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .about-img svg { width: 80px; height: 80px; opacity: 0.3; color: var(--gold); }
+  .about-badge {
+    position: absolute; bottom: 16px; left: 16px;
+    background: rgba(255,255,255,0.95); border-radius: 10px; padding: 16px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+  }
+  .about-badge .num { font-size: 28px; font-weight: 700; color: var(--gold); }
+  .about-badge .lbl { font-size: 12px; color: var(--navy); font-weight: 500; }
+  .about-text .section-label { text-align: left; }
+  .about-text h2 { font-size: 36px; font-weight: 700; color: var(--navy); margin-bottom: 24px; }
+  .about-text p { color: var(--slate); line-height: 1.8; margin-bottom: 16px; font-size: 16px; }
+  .about-facts { display: flex; gap: 32px; margin-top: 32px; padding-top: 32px; border-top: 1px solid #f1f1f1; }
+  .fact-num { font-size: 22px; font-weight: 700; color: var(--navy); }
+  .fact-lbl { font-size: 13px; color: var(--slate-light); margin-top: 2px; }
+  @media (max-width: 800px) {
+    .about-grid { grid-template-columns: 1fr; }
+    .about-img { height: 300px; }
+  }
+
+  /* WHY US */
+  #why-us { background: var(--navy); position: relative; overflow: hidden; }
+  #why-us::before {
+    content: ''; position: absolute; inset: 0;
+    background: radial-gradient(ellipse at 70% 50%, rgba(200,151,62,0.05) 0%, transparent 70%);
+  }
+  #why-us .section-title { color: #fff; }
+  #why-us .section-sub { color: rgba(255,255,255,0.6); }
+  .whyus-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; position: relative; z-index: 1; }
+  .whyus-card {
+    display: flex; gap: 20px; padding: 24px; border-radius: 10px;
+    border: 1px solid rgba(255,255,255,0.1); background: rgba(255,255,255,0.03);
+    transition: border-color 0.2s;
+  }
+  .whyus-card:hover { border-color: rgba(200,151,62,0.3); }
+  .whyus-icon {
+    width: 48px; height: 48px; background: rgba(200,151,62,0.1); border-radius: 10px;
+    display: flex; align-items: center; justify-content: center; shrink-0; flex-shrink: 0;
+    color: var(--gold);
+  }
+  .whyus-card h3 { font-size: 17px; font-weight: 700; color: #fff; margin-bottom: 8px; }
+  .whyus-card p { color: rgba(255,255,255,0.6); font-size: 14px; line-height: 1.7; }
+  @media (max-width: 700px) { .whyus-grid { grid-template-columns: 1fr; } }
+
+  /* CONTACT */
+  #contact { background: #fff; }
+  .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; }
+  .contact-info h2 { font-size: 36px; font-weight: 700; color: var(--navy); margin-bottom: 16px; }
+  .contact-info p { color: var(--slate-light); font-size: 16px; line-height: 1.7; margin-bottom: 32px; }
+  .contact-item { display: flex; gap: 16px; align-items: flex-start; margin-bottom: 24px; }
+  .contact-icon {
+    width: 40px; height: 40px; background: rgba(200,151,62,0.1); border-radius: 8px;
+    display: flex; align-items: center; justify-content: center; flex-shrink: 0; color: var(--gold);
+  }
+  .contact-item strong { display: block; color: var(--navy); font-weight: 600; margin-bottom: 2px; }
+  .contact-item a, .contact-item span { color: var(--slate-light); text-decoration: none; font-size: 15px; }
+  .contact-item a:hover { color: var(--gold); }
+  .contact-form { background: var(--cream); border-radius: 12px; padding: 32px; }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
+  .form-group { margin-bottom: 16px; }
+  .form-group label { display: block; font-size: 13px; font-weight: 500; color: var(--navy); margin-bottom: 6px; }
+  .form-group input, .form-group select, .form-group textarea {
+    width: 100%; padding: 12px 16px; border-radius: 8px; border: 1px solid #e2e8f0;
+    background: #fff; font-size: 15px; outline: none; transition: border-color 0.2s;
+    font-family: inherit;
+  }
+  .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+    border-color: var(--gold); box-shadow: 0 0 0 2px rgba(200,151,62,0.15);
+  }
+  .form-group textarea { resize: none; }
+  .btn-submit {
+    width: 100%; background: var(--gold); color: var(--navy); font-weight: 600;
+    padding: 16px; border-radius: 8px; border: none; cursor: pointer; font-size: 16px;
+    transition: background 0.2s; font-family: inherit;
+  }
+  .btn-submit:hover { background: var(--gold-light); }
+  .form-note { text-align: center; font-size: 12px; color: var(--slate-light); margin-top: 12px; }
+  @media (max-width: 800px) {
+    .contact-grid { grid-template-columns: 1fr; }
+    .form-row { grid-template-columns: 1fr; }
+  }
+
+  /* FOOTER */
+  footer { background: var(--navy); border-top: 1px solid rgba(255,255,255,0.1); padding: 48px 24px; }
+  .footer-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 32px; margin-bottom: 48px; }
+  .footer-logo-name { font-size: 18px; font-weight: 700; color: #fff; }
+  .footer-logo-sub { font-size: 10px; color: var(--gold); letter-spacing: 0.2em; text-transform: uppercase; display: block; margin-bottom: 12px; }
+  .footer p { color: rgba(255,255,255,0.5); font-size: 14px; line-height: 1.7; }
+  .footer h3 { color: #fff; font-weight: 600; margin-bottom: 16px; font-size: 15px; }
+  .footer-links a { display: block; color: rgba(255,255,255,0.5); text-decoration: none; font-size: 14px; margin-bottom: 8px; transition: color 0.2s; }
+  .footer-links a:hover { color: var(--gold); }
+  .footer-bottom { border-top: 1px solid rgba(255,255,255,0.1); padding-top: 24px; display: flex; justify-content: space-between; align-items: center; }
+  .footer-bottom p { color: rgba(255,255,255,0.3); font-size: 13px; }
+  @media (max-width: 700px) { .footer-grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="container header-inner">
+    <a href="#" style="text-decoration:none">
+      <div class="logo-name">SUMMIT</div>
+      <div class="logo-sub">Ceilings &amp; Partitions</div>
+    </a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#sectors">Sectors</a>
+      <a href="#about">About</a>
+      <a href="#why-us">Why Us</a>
+      <a href="#contact" class="nav-cta">Get a Quote</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-content">
+    <div>
+      <div class="hero-badge">
+        <div class="hero-badge-dot"></div>
+        <span>Est. 2001 &mdash; 25+ Years in the Trade</span>
+      </div>
+      <h1>Expert Ceilings &amp; <span>Partitions</span> Across London &amp; South East</h1>
+      <p>From schools and hospitals to heritage sites and upscale restaurants — Summit Ceilings &amp; Partitions delivers quality suspended ceilings, partitions, and drylining with the reliability that keeps clients coming back for over two decades.</p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn-gold">Get a Free Quote</a>
+        <a href="#services" class="btn-outline">Our Services</a>
+      </div>
+      <div class="hero-stats">
+        <div><div class="stat-num">25+</div><div class="stat-label">Years Experience</div></div>
+        <div><div class="stat-num">500+</div><div class="stat-label">Projects Completed</div></div>
+        <div><div class="stat-num">100%</div><div class="stat-label">Client Satisfaction</div></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-visual-main">
+        <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 21h19.5m-18-18v18m10.5-18v18m6-13.5V21M6.75 6.75h.75m-.75 3h.75m-.75 3h.75m3-6h.75m-.75 3h.75m-.75 3h.75M6.75 21v-3.375c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21M3 3h12m-.75 4.5H21m-3.75 0h.008v.008h-.008V7.5Z"/></svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="container">
+    <div class="text-center mb-64">
+      <div class="section-label">What We Do</div>
+      <h2 class="section-title">Our Services</h2>
+      <p class="section-sub">Complete ceilings and partitions solutions, from standard commercial installations to specialist heritage restoration work.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon">
+          <svg width="32" height="32" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 21h19.5m-18-18v18m10.5-18v18m6-13.5V21M6.75 6.75h.75m-.75 3h.75m-.75 3h.75m3-6h.75m-.75 3h.75m-.75 3h.75M6.75 21v-3.375c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21M3 3h12m-.75 4.5H21"/></svg>
+        </div>
+        <h3>Suspended Ceilings</h3>
+        <p>Full installation of metal grid and mineral fibre tile systems. We work with all major manufacturers including Armstrong, Rockfon, and Knauf to deliver clean, professional ceiling solutions.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">
+          <svg width="32" height="32" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6A2.25 2.25 0 016 3.75h2.25A2.25 2.25 0 0110.5 6v2.25a2.25 2.25 0 01-2.25 2.25H6a2.25 2.25 0 01-2.25-2.25V6zM3.75 15.75A2.25 2.25 0 016 13.5h2.25a2.25 2.25 0 012.25 2.25V18a2.25 2.25 0 01-2.25 2.25H6A2.25 2.25 0 013.75 18v-2.25zM13.5 6a2.25 2.25 0 012.25-2.25H18A2.25 2.25 0 0120.25 6v2.25A2.25 2.25 0 0118 10.5h-2.25a2.25 2.25 0 01-2.25-2.25V6zM13.5 15.75a2.25 2.25 0 012.25-2.25H18a2.25 2.25 0 012.25 2.25V18A2.25 2.25 0 0118 20.25h-2.25a2.25 2.25 0 01-2.25-2.25v-2.25z"/></svg>
+        </div>
+        <h3>Partitions &amp; Drylining</h3>
+        <p>Stud wall partitions, plasterboard drylining, and acoustic separation for offices, schools, and commercial buildings. Built to spec with fire-rated options available.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">
+          <svg width="32" height="32" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9.53 16.122a3 3 0 00-5.78 1.128 2.25 2.25 0 01-2.4 2.245 4.5 4.5 0 008.4-2.245c0-.399-.078-.78-.22-1.128zm0 0a15.998 15.998 0 003.388-1.62m-5.043-.025a15.994 15.994 0 011.622-3.395m3.42 3.42a15.995 15.995 0 004.764-4.648l3.876-5.814a1.151 1.151 0 00-1.597-1.597L14.146 6.32a15.996 15.996 0 00-4.649 4.763m3.42 3.42a6.776 6.776 0 00-3.42-3.42"/></svg>
+        </div>
+        <h3>MF Ceilings</h3>
+        <p>Metal frame (MF) ceiling systems for seamless, flush-finished ceilings. Ideal for high-end commercial spaces, restaurants, and heritage restoration projects.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">
+          <svg width="32" height="32" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M15.362 5.214A8.252 8.252 0 0112 21 8.25 8.25 0 016.038 7.047 8.287 8.287 0 009 9.601a8.983 8.983 0 013.361-6.867 8.21 8.21 0 003 2.48z"/><path stroke-linecap="round" stroke-linejoin="round" d="M12 18a3.75 3.75 0 00.495-7.468 5.99 5.99 0 00-1.925 3.547 5.975 5.975 0 01-2.133-1.001A3.75 3.75 0 0012 18z"/></svg>
+        </div>
+        <h3>Fire-Rated Systems</h3>
+        <p>Specialist fire-rated ceilings and partition installations meeting all current building regulations. Essential for schools, hospitals, and public buildings.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">
+          <svg width="32" height="32" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21v-8.25M15.75 21v-8.25M8.25 21v-8.25M3 9l9-6 9 6m-1.5 12V10.332A48.36 48.36 0 0012 9.75c-2.551 0-5.056.2-7.5.582V21M3 21h18M12 6.75h.008v.008H12V6.75z"/></svg>
+        </div>
+        <h3>Heritage &amp; Restoration</h3>
+        <p>Sensitive ceiling and partition work in listed buildings, heritage sites, and period properties. We understand the care and precision these projects demand.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">
+          <svg width="32" height="32" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25H12"/></svg>
+        </div>
+        <h3>Bulkheads &amp; Rafts</h3>
+        <p>Custom bulkhead and ceiling raft features for architectural detail and design impact. Perfect for restaurant fitouts, reception areas, and feature spaces.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTORS -->
+<section id="sectors">
+  <div class="container">
+    <div class="text-center mb-64">
+      <div class="section-label">Where We Work</div>
+      <h2 class="section-title">Sectors We Serve</h2>
+      <p class="section-sub">Over 25 years we've built a reputation across diverse sectors, each demanding its own standards of quality and compliance.</p>
+    </div>
+    <div class="sectors-grid">
+      <div class="sector-card">
+        <div class="sector-img" style="background:linear-gradient(135deg,#2a4060,#1a3050)">
+          <div class="sector-img-overlay"></div>
+          <h3>Schools &amp; Education</h3>
+        </div>
+        <p>Classroom ceilings, corridor partitions, and hall renovations across London and South East schools.</p>
+      </div>
+      <div class="sector-card">
+        <div class="sector-img" style="background:linear-gradient(135deg,#1a3040,#2a4a50)">
+          <div class="sector-img-overlay"></div>
+          <h3>Hospitals &amp; Healthcare</h3>
+        </div>
+        <p>Hygienic, fire-rated ceiling systems for NHS trusts, clinics, and healthcare facilities.</p>
+      </div>
+      <div class="sector-card">
+        <div class="sector-img" style="background:linear-gradient(135deg,#2a2a3a,#3a2a2a)">
+          <div class="sector-img-overlay"></div>
+          <h3>Restaurants &amp; Hospitality</h3>
+        </div>
+        <p>Bespoke ceiling features, acoustic solutions, and partitioning for upscale dining and hotels.</p>
+      </div>
+      <div class="sector-card">
+        <div class="sector-img" style="background:linear-gradient(135deg,#3a3020,#2a2010)">
+          <div class="sector-img-overlay"></div>
+          <h3>Heritage &amp; Listed Buildings</h3>
+        </div>
+        <p>Sympathetic ceiling restoration for period properties, old pubs, churches, and protected structures.</p>
+      </div>
+      <div class="sector-card">
+        <div class="sector-img" style="background:linear-gradient(135deg,#1a3050,#2a4060)">
+          <div class="sector-img-overlay"></div>
+          <h3>Commercial &amp; Offices</h3>
+        </div>
+        <p>Office fit-outs, open-plan partitioning, and ceiling installations for commercial properties.</p>
+      </div>
+      <div class="sector-card">
+        <div class="sector-img" style="background:linear-gradient(135deg,#203040,#304050)">
+          <div class="sector-img-overlay"></div>
+          <h3>Retail &amp; Leisure</h3>
+        </div>
+        <p>Shopping centres, gyms, cinemas, and leisure facilities — high-traffic environments built to last.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div>
+        <div class="about-img">
+          <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="0.5"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19.128a9.38 9.38 0 002.625.372 9.337 9.337 0 004.121-.952 4.125 4.125 0 00-7.533-2.493M15 19.128v-.003c0-1.113-.285-2.16-.786-3.07M15 19.128v.106A12.318 12.318 0 018.624 21c-2.331 0-4.512-.645-6.374-1.766l-.001-.109a6.375 6.375 0 0111.964-3.07M12 6.375a3.375 3.375 0 11-6.75 0 3.375 3.375 0 016.75 0zm8.25 2.25a2.625 2.625 0 11-5.25 0 2.625 2.625 0 015.25 0z"/></svg>
+          <div class="about-badge">
+            <div class="num">25+</div>
+            <div class="lbl">Years of Excellence</div>
+          </div>
+        </div>
+      </div>
+      <div class="about-text">
+        <div class="section-label">Our Story</div>
+        <h2>A Family Business Built on <span style="color:var(--gold)">Trust</span></h2>
+        <p>Summit Ceilings &amp; Partitions was founded over 25 years ago, growing from a single skilled tradesman into a trusted team delivering quality work across London and the South East.</p>
+        <p>We're a family business at heart — that same dedication to getting things right, properly, the first time, runs through everything we do.</p>
+        <p>Our reputation speaks for itself. Long-standing supply chain partners and clients return to us year after year because they know what they'll get: honest pricing, reliable teams, and workmanship that lasts. No shortcuts. No surprises.</p>
+        <div class="about-facts">
+          <div>
+            <div class="fact-num">Est. 2001</div>
+            <div class="fact-lbl">Companies House Registered</div>
+          </div>
+          <div>
+            <div class="fact-num">Family Run</div>
+            <div class="fact-lbl">Father &amp; Son Team</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section id="why-us">
+  <div class="container">
+    <div class="text-center mb-64" style="position:relative;z-index:1">
+      <div class="section-label">The Summit Difference</div>
+      <h2 class="section-title">Why Clients Choose Us</h2>
+      <p class="section-sub" style="color:rgba(255,255,255,0.6)">In a trade where reputation is everything, ours has been built one job at a time over 25 years.</p>
+    </div>
+    <div class="whyus-grid">
+      <div class="whyus-card">
+        <div class="whyus-icon">
+          <svg width="24" height="24" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M11.48 3.499a.562.562 0 011.04 0l2.125 5.111a.563.563 0 00.475.345l5.518.442c.499.04.701.663.321.988l-4.204 3.602a.563.563 0 00-.182.557l1.285 5.385a.562.562 0 01-.84.61l-4.725-2.885a.562.562 0 00-.586 0L6.982 20.54a.562.562 0 01-.84-.61l1.285-5.386a.562.562 0 00-.182-.557l-4.204-3.602a.562.562 0 01.321-.988l5.518-.442a.563.563 0 00.475-.345L11.48 3.5z"/></svg>
+        </div>
+        <div>
+          <h3>25+ Years Experience</h3>
+          <p>Over two decades of hands-on experience in every type of ceiling and partition installation. We've seen it all and solved it all.</p>
+        </div>
+      </div>
+      <div class="whyus-card">
+        <div class="whyus-icon">
+          <svg width="24" height="24" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"/></svg>
+        </div>
+        <div>
+          <h3>Supply Chain Trusted</h3>
+          <p>Our suppliers and material partners vouch for us. When your supply chain remembers your name, that says more than any advert.</p>
+        </div>
+      </div>
+      <div class="whyus-card">
+        <div class="whyus-icon">
+          <svg width="24" height="24" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 18.75a60.07 60.07 0 0115.797 2.101c.727.198 1.453-.342 1.453-1.096V18.75M3.75 4.5v.75A.75.75 0 013 6h-.75m0 0v-.375c0-.621.504-1.125 1.125-1.125H20.25M2.25 6v9m18-10.5v.75c0 .414.336.75.75.75h.75m-1.5-1.5h.375c.621 0 1.125.504 1.125 1.125v9.75c0 .621-.504 1.125-1.125 1.125h-.375m1.5-1.5H21a.75.75 0 00-.75.75v.75m0 0H3.75m0 0h-.375a1.125 1.125 0 01-1.125-1.125V15m1.5 1.5v-.75A.75.75 0 003 15h-.75"/></svg>
+        </div>
+        <div>
+          <h3>Honest Pricing</h3>
+          <p>Clear, detailed quotes with no hidden costs. We price fairly and deliver exactly what we promise — every time.</p>
+        </div>
+      </div>
+      <div class="whyus-card">
+        <div class="whyus-icon">
+          <svg width="24" height="24" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19.128a9.38 9.38 0 002.625.372 9.337 9.337 0 004.121-.952 4.125 4.125 0 00-7.533-2.493M15 19.128v-.003c0-1.113-.285-2.16-.786-3.07M15 19.128v.106A12.318 12.318 0 018.624 21c-2.331 0-4.512-.645-6.374-1.766l-.001-.109a6.375 6.375 0 0111.964-3.07M12 6.375a3.375 3.375 0 11-6.75 0 3.375 3.375 0 016.75 0zm8.25 2.25a2.625 2.625 0 11-5.25 0 2.625 2.625 0 015.25 0z"/></svg>
+        </div>
+        <div>
+          <h3>Reliable Teams</h3>
+          <p>Our 4-6 man teams turn up on time, work cleanly, and finish the job right. We treat every site with respect — whether it's a school or a five-star restaurant.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="section-label">Get In Touch</div>
+        <h2>Request a Free Quote</h2>
+        <p>Whether you need a full ceiling installation, partition walls, or specialist heritage work — get in touch for an honest, no-obligation quote.</p>
+        <div class="contact-item">
+          <div class="contact-icon">
+            <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
+          </div>
+          <div><strong>Phone</strong><a href="tel:+440000000000">+44 (0) 000 000 0000</a></div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">
+            <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"/></svg>
+          </div>
+          <div><strong>Email</strong><a href="mailto:info@example.com">info@example.com</a></div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">
+            <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/></svg>
+          </div>
+          <div><strong>Office</strong><span>123 High Street, London, South East</span></div>
+        </div>
+      </div>
+      <div class="contact-form">
+        <form action="#" method="POST">
+          <div class="form-row">
+            <div class="form-group" style="margin-bottom:0">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" required placeholder="John Smith">
+            </div>
+            <div class="form-group" style="margin-bottom:0">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" required placeholder="07700 900000">
+            </div>
+          </div>
+          <div class="form-group" style="margin-top:16px">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" required placeholder="john@example.com">
+          </div>
+          <div class="form-group">
+            <label for="service">Service Required</label>
+            <select id="service" name="service">
+              <option value="">Select a service</option>
+              <option>Suspended Ceilings</option>
+              <option>Partitions &amp; Drylining</option>
+              <option>MF Ceilings</option>
+              <option>Fire-Rated Systems</option>
+              <option>Heritage &amp; Restoration</option>
+              <option>Bulkheads &amp; Rafts</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Project Details</label>
+            <textarea id="message" name="message" rows="4" required placeholder="Tell us about your project — location, type of work, approximate size, any specific requirements..."></textarea>
+          </div>
+          <button type="submit" class="btn-submit">Send Enquiry</button>
+          <p class="form-note">We aim to respond within 24 hours.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo-name">SUMMIT</div>
+        <span class="footer-logo-sub">Ceilings &amp; Partitions</span>
+        <p>Specialist ceilings and partitions contractor with 25+ years experience across London, Essex and South East England.</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <div class="footer-links">
+          <a href="#services">Our Services</a>
+          <a href="#sectors">Sectors</a>
+          <a href="#about">About Us</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p style="margin-bottom:8px">Summit Ceilings &amp; Partitions</p>
+        <p style="margin-bottom:8px">123 High Street, London</p>
+        <p style="margin-bottom:8px">South East England</p>
+        <p style="margin-top:8px"><a href="tel:+440000000000" style="color:rgba(255,255,255,0.5);text-decoration:none">+44 (0) 000 000 0000</a></p>
+        <p><a href="mailto:info@example.com" style="color:rgba(255,255,255,0.5);text-decoration:none">info@example.com</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 Summit Ceilings &amp; Partitions. All rights reserved.</p>
+      <p style="color:rgba(255,255,255,0.2);font-size:12px">Website by InclusiFund Studio</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
